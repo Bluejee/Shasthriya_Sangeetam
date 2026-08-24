@@ -12,8 +12,13 @@ groupings, and listen to the avartana turn over.
 with the katapayadi cipher that hides each one's number inside its own name, and the janya
 ragas born from each.
 
+**→ [Open the app](https://bluejee.github.io/Shasthriya_Sangeetam/)**
+
 > Domain references: **[TALAS.md](TALAS.md)** · **[RAGAS.md](RAGAS.md)**
 > Build plan: **[WORKPLAN.md](WORKPLAN.md)**
+
+Fully static — no backend, no build step at runtime, no data leaves the browser.
+Every setting lives in the URL, so a link carries the exact configuration.
 
 ![The raga tab](docs/raga.png)
 
